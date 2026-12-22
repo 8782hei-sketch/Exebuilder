@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Izin default untuk ExeBuilder",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "cli:default",
+    "dialog:default"
+  ]
+}

@@ -1,0 +1,25 @@
+[package]
+name = "exebuilder"
+version = "1.0.0"
+description = "Universal Local Build Orchestrator for Python & Node.js"
+authors = ["ExeBuilder"]
+edition = "2021"
+
+[lib]
+name = "exebuilder_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-cli = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["process", "io-util", "rt-multi-thread", "macros"] }
+zip = "2"
+tempfile = "3"
+regex = "1"
+walkdir = "2"
